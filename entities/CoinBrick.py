@@ -25,3 +25,4 @@ class CoinBrick(EntityBase):
             (self.rect.x + cam.x, self.rect.y + 2),
         )
         self.screen.blit(self.image, (self.rect.x + cam.x, self.rect.y - 1))
+# Hey there
